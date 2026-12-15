@@ -23,8 +23,8 @@ they run on +/- 25 volts&nbsp;
 
 I have other auctions for ward beck stuff.. take a look.
 
-![M460A - Input Module - 30757121 - 01.jpg](<M460A - Input Module - 30757121 - 01.jpg>)
-![M460A - Input Module - 30757121 - 02.jpg](<M460A - Input Module - 30757121 - 02.jpg>)
-![M460A - Input Module - 30757121 - 03.jpg](<M460A - Input Module - 30757121 - 03.jpg>)
-![M460A - Input Module - 30757121 - 04.jpg](<M460A - Input Module - 30757121 - 04.jpg>)
-![M460A - Input Module - 30757121 - 05.jpg](<M460A - Input Module - 30757121 - 05.jpg>)
+![M460A - Input Module - 30757121 - 01.jpg](<30757121 - 01.jpg>)
+![M460A - Input Module - 30757121 - 02.jpg](<30757121 - 02.jpg>)
+![M460A - Input Module - 30757121 - 03.jpg](<30757121 - 03.jpg>)
+![M460A - Input Module - 30757121 - 04.jpg](<30757121 - 04.jpg>)
+![M460A - Input Module - 30757121 - 05.jpg](<30757121 - 05.jpg>)

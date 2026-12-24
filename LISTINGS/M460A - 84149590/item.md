@@ -1,6 +1,6 @@
 # M460A - Input Module - 84149590
 
-**SOLD** · $1,223.56 · 2024|57-08-11 · vancouver, Canada
+**SOLD** · $1,223.30 · 2024|57-08-11 · vancouver, Canada
 
 _Ward Beck M460A_
 
@@ -8,6 +8,19 @@ _Ward Beck M460A_
 - Seen on: Reverb
 - Condition: Very Good
 - Link: https://reverb.com/item/84149590-ward-beck-m460a
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 1,214.82 USD | SOLD |
+| 2026|59-12-14 | 1,216.93 USD | SOLD |
+| 2026|59-12-14 | 1,217.95 USD | SOLD |
+| 2026|59-12-14 | 1,219.47 USD | SOLD |
+| 2026|59-12-14 | 1,220.15 USD | SOLD |
+| 2026|59-12-14 | 1,220.92 USD | SOLD |
+| 2026|59-12-14 | 1,223.30 USD | SOLD |
+| 2026|59-12-14 | 1,223.56 USD | SOLD |
 
 ## Description
 

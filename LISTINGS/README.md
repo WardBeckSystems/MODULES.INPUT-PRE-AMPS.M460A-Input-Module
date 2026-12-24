@@ -4,7 +4,7 @@
 
 ## M460A - Input Module - 84149590
 
-**SOLD** · $1,223.56 · 2024|57-08-11 · vancouver, Canada · [details](<M460A - 84149590/item.md>)
+**SOLD** · $1,223.30 · 2024|57-08-11 · vancouver, Canada · [details](<M460A - 84149590/item.md>)
 
 <a href="M460A%20-%2084149590/84149590%20-%2001.jpg"><img src="M460A%20-%2084149590/84149590%20-%2001.jpg" width="200" alt="M460A - Input Module - 84149590 - 01.jpg"></a>
 <a href="M460A%20-%2084149590/84149590%20-%2002.jpg"><img src="M460A%20-%2084149590/84149590%20-%2002.jpg" width="200" alt="M460A - Input Module - 84149590 - 02.jpg"></a>
@@ -16,7 +16,7 @@
 
 ## M460A - Input Module - 42986462
 
-**SOLD** · $1,272.96 · 2021|54-08-09 · New Westminster, Canada · [details](<M460A - 42986462/item.md>)
+**SOLD** · $1,272.70 · 2021|54-08-09 · New Westminster, Canada · [details](<M460A - 42986462/item.md>)
 
 <a href="M460A%20-%2042986462/42986462%20-%2001.jpg"><img src="M460A%20-%2042986462/42986462%20-%2001.jpg" width="200" alt="M460A - Input Module - 42986462 - 01.jpg"></a>
 <a href="M460A%20-%2042986462/42986462%20-%2002.jpg"><img src="M460A%20-%2042986462/42986462%20-%2002.jpg" width="200" alt="M460A - Input Module - 42986462 - 02.jpg"></a>
@@ -39,7 +39,7 @@ _and 4 more in [M460A - Input Module - 42986462](<M460A - 42986462/>)_
 
 ## M460A - Input Module - 30763913
 
-**SOLD** · $763.36 · 2019|52-12-20 · Vancouver, Canada · [details](<M460A - 30763913/item.md>)
+**SOLD** · $763.20 · 2019|52-12-20 · Vancouver, Canada · [details](<M460A - 30763913/item.md>)
 
 <a href="M460A%20-%2030763913/30763913%20-%2001.jpg"><img src="M460A%20-%2030763913/30763913%20-%2001.jpg" width="200" alt="M460A - Input Module - 30763913 - 01.jpg"></a>
 <a href="M460A%20-%2030763913/30763913%20-%2002.jpg"><img src="M460A%20-%2030763913/30763913%20-%2002.jpg" width="200" alt="M460A - Input Module - 30763913 - 02.jpg"></a>
